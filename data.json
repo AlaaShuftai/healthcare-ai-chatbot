@@ -1,0 +1,110 @@
+{
+        "info": [
+            {"title": "greeting",
+             "requests": ["Hi there", "How are you", "Is anyone there?", "Hey", "Hola", "Hello", "Good day", "Hi", "Good evening", "Howdy", "Hi everyone", "Hello there", "Greetings", "Hiya", "What's up?", "Good to see you", "Hey there", "Yo", "Morning", "Hello, how's it going?", "Hi, how are you doing?"],
+             "responses": ["Hello, thanks for asking", "Good to see you again", "Hi there, how can I help?", "Hey, how can I assist?", "Hello, what can I do for you today?", "Hi! How’s it going?", "Hey! What’s on your mind?", "Greetings! How can I help today?", "Hi! Let me know how I can assist you."],
+             "context": []
+            },
+            {"title": "goodbye",
+             "requests": ["Bye", "See you later", "Goodbye", "Nice chatting to you, bye", "Till next time", "Catch you later", "Take care", "Farewell", "Talk soon", "Bye for now", "So long", "See ya", "Later", "Peace", "Adios", "Ciao", "See you around", "Bye bye", "Have a good one", "Catch you soon"],
+             "responses": ["See you!", "Have a nice day", "Bye! Come back again soon.", "Take care!", "Goodbye, take care!", "Catch you later!", "Till next time!", "Bye for now!", "Wishing you a great day ahead!"],
+             "context": []
+            },
+            {"title": "thanks",
+             "requests": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks", "Thanks for helping me", "Much appreciated", "Grateful", "Thanks a lot", "Big thanks", "Cheers", "Many thanks", "Thank you very much", "Thanks for your support", "Thanks a million", "Thanks a ton", "Endless thanks", "I appreciate it", "Thanks so much", "A huge thanks"],
+             "responses": ["Happy to help!", "Any time!", "My pleasure", "You're welcome!", "Glad I could assist!", "No problem!", "Always happy to help!", "It’s my pleasure to help", "You’re very welcome!"],
+             "context": []
+            },
+            {"title": "noanswer",
+             "requests": ["What?", "Huh?", "Say again?", "Repeat please?", "I didn't get that", "Come again?", "Not clear", "Explain more", "What do you mean?", "I don’t follow", "Can you clarify?", "Pardon?", "What are you saying?", "Huh, what was that?", "Not sure what you mean", "Can you elaborate?", "I need more details"],
+             "responses": ["Sorry, can't understand you", "Please give me more info", "Not sure I understand", "Could you clarify?", "I'm not following, can you rephrase?", "Let me know if you can elaborate", "I didn’t quite get that", "Can you provide more details?", "I need more information to assist you"],
+             "context": []
+            },
+            {"title": "options",
+             "requests": ["How you could help me?", "What you can do?", "What help you provide?", "How you can be helpful?", "What support is offered", "What are your features?", "Tell me about your capabilities", "How can you assist?", "What services do you provide?", "What are your abilities?", "How can you support me?", "What can you handle?", "What features do you have?", "Explain your functionalities", "What tools do you offer?"],
+             "responses": ["I can guide you through Adverse drug reaction list, Blood pressure tracking, Hospitals and Pharmacies", "Offering support for Adverse drug reaction, Blood pressure, Hospitals and Pharmacies", "I assist with healthcare data management, including adverse drugs, blood pressure, and locating facilities", "My capabilities include managing healthcare-related tasks and data entry", "I provide tools for tracking and managing health information", "I can support with healthcare inquiries and guidance"],
+             "context": []
+            },
+            {"title": "adverse_drug",
+             "requests": ["How to check Adverse drug reaction?", "Open adverse drugs module", "Give me a list of drugs causing adverse behavior", "List all drugs suitable for patient with adverse reaction", "Which drugs don’t have adverse reaction?", "Show adverse drug reactions", "Check drugs with side effects", "Find drugs causing minimal reactions", "Adverse drug info", "Adverse reaction drug lookup", "Search for safe drugs", "Drugs without side effects", "Drug reaction checker", "Check drug interactions", "Identify drugs with reactions"],
+             "responses": ["Navigating to Adverse drug reaction module", "Loading adverse drug reaction data", "Here is the adverse drug reaction information", "Accessing drug safety database", "Retrieving adverse reaction details", "Adverse drug module open", "Here are the requested details on adverse drugs"],
+             "context": []
+            },
+            {"title": "blood_pressure",
+             "requests": ["Open blood pressure module", "Task related to blood pressure", "Blood pressure data entry", "I want to log blood pressure results", "Blood pressure data management", "Track blood pressure readings", "Blood pressure logging", "Manage BP data", "Enter blood pressure info", "Start blood pressure task", "Log BP readings", "Record blood pressure", "Blood pressure monitoring", "BP tracking", "Check blood pressure trends"],
+             "responses": ["Navigating to Blood Pressure module", "Opening blood pressure tracking module", "Blood pressure management module activated", "Launching BP monitoring tool", "BP module now accessible", "Start tracking BP", "Here’s the blood pressure module"],
+             "context": []
+            },
+            {"title": "blood_pressure_search",
+             "requests": ["I want to search for blood pressure result history", "Blood pressure for patient", "Load patient blood pressure result", "Show blood pressure results for patient", "Find blood pressure results by ID", "Search BP history", "Patient's blood pressure records", "Retrieve BP data", "Search for BP results", "Lookup BP by ID", "Access blood pressure logs", "Find patient's BP history", "Search blood pressure by record"],
+             "responses": ["Please provide Patient ID", "Patient ID?", "Can you give the patient’s ID?", "I need the patient ID to proceed", "Patient identification needed", "Enter patient ID to continue", "Please input patient ID"],
+             "context": ["search_blood_pressure_by_patient_id"]
+            },
+            {"title": "search_blood_pressure_by_patient_id",
+             "requests": ["12345", "67890", "ID provided", "Here's the patient ID", "Processing ID", "Patient ID submitted", "Fetching by ID", "Looking up ID", "Entered ID", "This is the ID", "Load BP for given ID"],
+             "responses": ["Loading Blood pressure result for Patient", "Retrieving blood pressure data", "Fetching BP history", "Patient data loading", "BP results are on their way", "Data for the entered ID being retrieved", "Fetching BP details now"],
+             "context": []
+            },
+            {"title": "pharmacy_search",
+             "requests": ["Find me a pharmacy", "Find pharmacy", "List of pharmacies nearby", "Locate pharmacy", "Search pharmacy", "Pharmacy lookup", "Pharmacies near me", "Nearby pharmacies", "Search for pharmacy", "Pharmacy finder", "Pharmacy search", "Find local pharmacies", "Locate a chemist", "Nearby drugstores", "Where is the closest pharmacy?"],
+             "responses": ["Please provide pharmacy name", "Can you share the pharmacy name?", "Pharmacy name needed", "What’s the pharmacy name?", "Enter the pharmacy name for details"],
+             "context": ["search_pharmacy_by_name"]
+            },
+            {"title": "search_pharmacy_by_name",
+             "requests": ["Pharmacy A", "Pharmacy B", "Looking for this pharmacy", "Specific pharmacy info", "Here’s the name", "Pharmacy details required", "Here’s the requested pharmacy", "Fetching pharmacy by name", "Pharmacy information request", "Loading data for pharmacy"],
+             "responses": ["Loading pharmacy details", "Fetching pharmacy data", "Retrieving pharmacy information", "Pharmacy data on its way", "Pharmacy information loading now"],
+             "context": []
+            },
+            {"title": "hospital_search",
+             "requests": ["Lookup for hospital", "Searching for hospital to transfer patient", "I want to search hospital data", "Hospital lookup for patient", "Looking up hospital details", "Find a hospital", "Search for hospitals", "Nearby hospitals", "Hospital finder", "Hospital search", "Find healthcare facilities", "Locate nearby hospitals", "Search hospitals by location", "Search for a medical facility"],
+             "responses": ["Please provide hospital name or location", "Can you share the hospital name or location?", "Hospital name or location needed", "What’s the hospital name or area?", "Enter the hospital details to proceed"],
+             "context": ["search_hospital_by_params"]
+            },
+            {"title": "search_hospital_by_params",
+             "requests": ["Location A", "Hospital B", "Searching for this hospital", "Looking in this area", "Hospital query", "Searching by location", "Hospital in area X", "Looking for hospitals nearby", "Provide hospital location"],
+             "responses": ["Please provide hospital type", "What type of hospital are you searching for?", "Need hospital type info", "Which type of hospital do you need?", "Enter hospital type to continue"],
+             "context": ["search_hospital_by_type"]
+            },
+            {"title": "search_hospital_by_type",
+             "requests": ["General", "Specialized", "Cardiac", "Orthopedic", "Children’s hospital", "Maternity", "Surgical", "Rehabilitation", "Emergency", "Mental health", "Oncology", "Trauma center"],
+             "responses": ["Loading hospital details", "Fetching hospital information", "Retrieving hospital data", "Hospital info on its way", "Hospital details being loaded"],
+             "context": []
+            },
+            {"title": "disease_information",
+             "requests": ["Tell me about diabetes", "What are the causes of hypertension?", "How to treat anemia?", "Symptoms of COVID-19", "What causes migraines?", "Explain asthma causes and treatment", "How to prevent heart disease?", "Cure for common cold", "Reasons for back pain", "How to manage arthritis?", "What are the symptoms of depression?", "Treatment for skin allergies", "Why do I get headaches?", "What are heart disease causes?", "How to treat cancer?", "Explain diabetes management", "What are the signs of cancer?"],
+             "responses": [
+                "Diabetes is caused by high blood sugar levels. Treatment includes insulin or other medications and dietary changes.",
+                "Hypertension can be caused by stress, high salt intake, or genetics. Lifestyle changes and medications can help manage it.",
+                "Anemia is often due to iron deficiency. Treatment includes iron supplements and a diet rich in iron.",
+                "COVID-19 symptoms include fever, cough, and shortness of breath. Consult a doctor for proper diagnosis.",
+                "Migraines can be triggered by stress, dehydration, or certain foods. Treatment may involve pain relief medications and lifestyle adjustments.",
+                "Asthma is often caused by allergies or environmental factors. Inhalers and medications can help manage it.",
+                "Prevent heart disease by exercising, eating a balanced diet, and avoiding smoking.",
+                "Common cold can be managed with rest, hydration, and over-the-counter medications.",
+                "Back pain may be caused by poor posture, injury, or stress. Treatment involves physical therapy and proper rest.",
+                "Arthritis can be managed with anti-inflammatory medications and physical therapy.",
+                "Symptoms of depression include sadness, fatigue, and loss of interest. Therapy and medications can help.",
+                "Skin allergies can be treated with antihistamines and avoiding allergens.",
+                "Headaches can have many causes, such as stress or dehydration. Identify triggers and consult a doctor if persistent.",
+                "Heart disease can result from high cholesterol, smoking, or a sedentary lifestyle. Treatment includes medications and lifestyle modifications.",
+                "Cancer treatment depends on the type and stage, and may include surgery, chemotherapy, radiation, or immunotherapy.",
+                "Diabetes management involves monitoring blood sugar, regular exercise, a healthy diet, and sometimes medication like insulin.",
+                "Signs of cancer can include unexplained weight loss, persistent fatigue, or unusual lumps. Early detection is crucial."
+             ],
+             "context": []
+            },
+            {"title": "preventive_measures",
+             "requests": ["How to prevent heart disease?", "Ways to avoid diabetes", "How can I reduce cancer risk?", "Tips for staying healthy", "Preventive tips for hypertension", "How to avoid common illnesses?", "What are preventive measures for asthma?"],
+             "responses": ["To prevent heart disease, maintain a healthy diet, exercise regularly, and avoid smoking.", "Avoid diabetes by managing your weight, eating low-sugar foods, and staying active.", "Reduce cancer risk by avoiding tobacco, maintaining a healthy diet, and going for regular screenings.", "Staying healthy includes eating balanced meals, regular exercise, and getting enough sleep.", "Prevent hypertension by reducing salt intake, managing stress, and regular physical activity.", "Common illnesses can be avoided by maintaining hygiene, eating nutritious food, and regular health check-ups.", "Prevent asthma by avoiding allergens, using air purifiers, and following prescribed medications."]
+            },
+            {"title": "symptoms_checker",
+             "requests": ["I have a headache, what could it be?", "Symptoms of tiredness and dizziness", "What are these chest pains?", "Why am I feeling breathless?", "Symptoms of fever and cough", "I feel fatigued, what’s the cause?", "What does stomach pain indicate?"],
+             "responses": ["A headache can be caused by stress, dehydration, or other factors. Rest and hydration may help.", "Tiredness and dizziness can be signs of anemia, dehydration, or low blood sugar. Consult a doctor if it persists.", "Chest pains should not be ignored; they may indicate heart issues. Seek medical attention immediately.", "Breathlessness could be due to asthma, anxiety, or a more serious condition like a heart problem. Consult a doctor.", "Fever and cough are common symptoms of viral infections or flu. Rest and hydration are recommended.", "Fatigue may be caused by lack of sleep, stress, or underlying health issues. Consider consulting a healthcare provider.", "Stomach pain can be due to indigestion, food poisoning, or more serious conditions like ulcers. Monitor symptoms and see a doctor if it worsens."]
+            },
+            {"title": "treatment_guidance",
+             "requests": ["What’s the best way to treat diabetes?", "How to handle high blood pressure?", "Treatment options for cancer", "Best remedies for migraines", "How do I treat asthma attacks?", "Managing arthritis pain", "What’s the cure for skin allergies?"],
+             "responses": ["Diabetes treatment includes insulin, oral medications, and lifestyle changes such as exercise and a healthy diet.", "High blood pressure can be managed with medications, a low-sodium diet, and regular exercise.", "Cancer treatment depends on its type and stage, including surgery, chemotherapy, and radiation.", "Migraines can be relieved by rest, hydration, and prescribed medications.", "Asthma attacks are treated with quick-relief inhalers and avoiding known triggers.", "Arthritis pain can be managed with anti-inflammatory medications and regular physiotherapy.", "Skin allergies can be treated by avoiding allergens and using antihistamines or topical creams as prescribed by a doctor."]
+            }
+        ]
+    }
+    
