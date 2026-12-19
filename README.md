@@ -1,6 +1,6 @@
 **What if an AI could understand the intention behind a patient's words, rather than simply respond to them? 🤔**
 
-# Healthcare AI Chatbot
+# Healthcare AI Chatbot 👩‍⚕️🤖
 
 *Exploring the intersection of Natural Language Processing, Transformer architectures, and digital healthcare.*
 
